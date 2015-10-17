@@ -2,6 +2,6 @@
 
 Here there are some useful articles and links to help you.
 
-## Integration with Frameworks
+## Integration with frameworks
 
 * [Angular 1.x](https://github.com/js-cookie/js-cookie/wiki/Integration-with-Angular-1.x)
