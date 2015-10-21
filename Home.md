@@ -1,7 +1,10 @@
-# Welcome to the js-cookie wiki!
+      _____  _                _     _    _                    
+     / ____|| |              | |   | |  | |                             .-.________
+    | (___  | |_  __ _  _ __ | |_  | |__| |  ___  _ __  ___        ----/ \ )_______)
+     \___ \ | __|/ _` || '__|| __| |  __  | / _ \| '__|/ _ \        (  (/()___)
+     ____) || |_| (_| || |   | |_  | |  | ||  __/| |  |  __/             ()__)
+    |_____/  \__|\__,_||_|    \__| |_|  |_| \___||_|   \___|     ----\___()_)
 
-Here there are some useful articles and links to help you.
+# JavaScript Cookie Wiki!
 
-## Integration with frameworks
-
-* [Angular 1.x](https://github.com/js-cookie/js-cookie/wiki/Integration-with-Angular-1.x)
+Here you can find useful articles and links that will help you.
