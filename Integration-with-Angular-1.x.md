@@ -24,10 +24,10 @@ appModule.factory('phpCookies', function() {
     .noConflict()
     .withConverter(function(value, name) {
       return value
-            // Decode all characters according to the "encodeURIComponent" spec
-            .replace(/(%[0-9A-Z]{2})+/g, decodeURIComponent)
             // Decode the plus sign to spaces
             .replace(/\+/g, ' ')
+            // Decode all characters according to the "encodeURIComponent" spec
+            .replace(/(%[0-9A-Z]{2})+/g, decodeURIComponent);
     });
 });
 ```
