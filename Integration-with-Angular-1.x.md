@@ -26,7 +26,7 @@ appModule.factory('phpCookies', function() {
       return value
             // Decode the plus sign to spaces
             .replace(/\+/g, ' ')
-            // Decode all characters according to the "encodeURIComponent" spec
+            // Decode all characters according to the "decodeURIComponent" spec
             .replace(/(%[0-9A-Z]{2})+/g, decodeURIComponent);
     });
 });
