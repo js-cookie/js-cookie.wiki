@@ -35,17 +35,6 @@ appModule.factory('phpCookies', function() {
 The usage would be something like this:
 
 ```javascript
-appModule.service('customDataStore', ['phpCookies', function(phpCookies) {
-  this.storeData = function(data) {
-    phpCookies.set('data', data);
-  };
-  this.containsStoredData = function() {
-    return phpCookies.get('data');
-  }
-}]);
-appModule.controller('customController', function(customDataStore) {
-  console.log(customDataStore.containsStoredData('name')); // => false
-  customDataStore.storeData('name');
-  console.log(customDataStore.containsStoredData('name')); // => true
-});
+phpCookies.set('name', 'value');
+phpCookies.get('name'); // => 'value'
 ```
