@@ -16,15 +16,17 @@ Cookies.set('foo', 'bar', {
 Also, you can specify fractions to expire in half a day (12 hours):
 
 ```javascript
+var inHalfADay = 0.5;
 Cookies.set('foo', 'bar', {
-    expires: 0.5
+    expires: inHalfADay
 });
 ```
 
 Or in 30 minutes:
 
 ```javascript
+var in30Minutes = 1/48;
 Cookies.set('foo', 'bar', {
-    expires: 1/48
+    expires: in30Minutes
 });
 ```
