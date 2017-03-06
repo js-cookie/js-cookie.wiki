@@ -1,0 +1,3 @@
+This is the list of CDNs that are supported by the community or by the CDN service itself. They are by no means officially supported by the js-cookie team.
+
+* https://unpkg.com/js-cookie
