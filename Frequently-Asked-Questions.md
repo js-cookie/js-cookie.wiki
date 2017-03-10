@@ -30,3 +30,19 @@ Cookies.set('foo', 'bar', {
     expires: in30Minutes
 });
 ```
+
+## How to remove all cookies?
+
+It's not possible to remove literally all cookies from the user's browser. Some of them might have been created with a separate `domain` or `path` attribute than the one the user is currently in or even created with the `httpOnly` attribute and therefore they might not be visible.
+
+What it's possible is to try to remove all cookies that are visible to the user:
+
+```javascript
+Object.keys(Cookies.get()).forEach(function(cookieName) {
+  var neededAttributes = {
+    // Here you pass the same attributes that were used when the cookie was created
+    // and are required when removing the cookie
+  };
+  Cookies.remove(cookieName, neededAttributes);
+});
+```
