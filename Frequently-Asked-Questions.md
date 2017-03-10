@@ -46,3 +46,9 @@ Object.keys(Cookies.get()).forEach(function(cookieName) {
   Cookies.remove(cookieName, neededAttributes);
 });
 ```
+
+## How to extend or add a new plugin or functionality to the library?
+
+js-cookie does not have an easy way to add plugins or to extend any of its functionality. And that's by design.
+
+See [this](https://github.com/js-cookie/js-cookie/wiki/Design-Patterns-To-Use-With-JavaScript-Cookie#composition-over-inheritance) for additional information and why.
