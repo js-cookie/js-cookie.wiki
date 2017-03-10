@@ -1,6 +1,6 @@
 Reference version: [2.0.4](https://github.com/js-cookie/js-cookie/tree/v2.0.4)
 
-## Expire cookies in less than a day?
+## How to make the cookie expire in less than a day?
 
 JavaScript Cookie supports a [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) instance to be passed in the [expires attribute](https://github.com/js-cookie/js-cookie/tree/v2.0.4#expires). That provides a lot of flexibility since a [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) instance can specify any moment in time.
 
