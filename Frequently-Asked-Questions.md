@@ -47,6 +47,23 @@ Object.keys(Cookies.get()).forEach(function(cookieName) {
 });
 ```
 
+## Why are my cookies being deleted?
+
+They are probably too big or there are too many cookies in the same domain.
+
+According to [RFC 6265](http://tools.ietf.org/html/rfc6265#section-6.1), which is the specification browsers implement for cookies:
+
+> Practical user agent implementations have limits on the number and
+size of cookies that they can store. General-use user agents SHOULD
+provide each of the following minimum capabilities:
+> * At least 4096 bytes per cookie (as measured by the sum of the length of the cookie's name, value, and attributes).
+> * At least 50 cookies per domain.
+> * At least 3000 cookies total.
+
+This means that the browser could be truncating the cookies due to this size limit.
+
+We recommend to not exceed the imposed limits stated in the RFC.
+
 ## How to extend or add a new plugin or functionality to the library?
 
 js-cookie does not have an easy way to add plugins or to extend any of its functionality. And that's by design.
