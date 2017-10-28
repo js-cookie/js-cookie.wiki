@@ -2,3 +2,4 @@ This is the list of CDNs that are supported by the community or by the CDN servi
 
 * https://unpkg.com/js-cookie
 * https://cdnjs.com/libraries/js-cookie
+* https://jsdelivr.com/package/npm/js-cookie
