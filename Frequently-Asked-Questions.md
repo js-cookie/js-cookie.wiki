@@ -69,3 +69,7 @@ We recommend to not exceed the imposed limits stated in the RFC.
 js-cookie does not have an easy way to add plugins or to extend any of its functionality. And that's by design.
 
 See [this](https://github.com/js-cookie/js-cookie/wiki/Design-Patterns-To-Use-With-JavaScript-Cookie#composition-over-inheritance) for additional information and why.
+
+## Can I set two cookies with the same name?
+
+No. js-cookie does not support two cookies with the same name in the same domain. Unexpected things might happen, see [here](https://github.com/js-cookie/js-cookie/issues/226) for details.
