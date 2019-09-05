@@ -1,0 +1,1 @@
+Thanks for [Browserstack](https://www.browserstack.com/) for providing unlimited browser testing free of cost.
