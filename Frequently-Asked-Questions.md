@@ -77,3 +77,11 @@ No. js-cookie does not support two cookies with the same name in the same domain
 ## Why does the browser not remove the cookies after I close it?
 
 If you're using Chrome, check the feature "Continue where I left off". For more details, check [here](https://stackoverflow.com/a/10772420/1400037).
+
+## I'm using `HttpOnly: true`. Where's my cookie?
+
+`HttpOnly` cookies are inaccessible to client-side JavaScript. But the restriction goes both ways: you cannot create a `HttpOnly` cookie either. The following is effectively a noop:
+
+```javascript
+Cookies.set('foo', 'bar', { HttpOnly: true}) // no cookie is being set anywhere
+```
