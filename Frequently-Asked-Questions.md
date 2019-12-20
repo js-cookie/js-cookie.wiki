@@ -74,6 +74,6 @@ See [this](https://github.com/js-cookie/js-cookie/wiki/Design-Patterns-To-Use-Wi
 
 No. js-cookie does not support two cookies with the same name in the same domain. Unexpected things might happen, see [here](https://github.com/js-cookie/js-cookie/issues/226) for details.
 
-## Why the browser does not remove the cookies after I close it?
+## Why does the browser not remove the cookies after I close it?
 
 If you're using Chrome, check the feature "Continue where I left off". For more details, check [here](https://stackoverflow.com/a/10772420/1400037).
