@@ -78,10 +78,18 @@ No. js-cookie does not support two cookies with the same name in the same domain
 
 If you're using Chrome, check the feature "Continue where I left off". For more details, check [here](https://stackoverflow.com/a/10772420/1400037).
 
-## I'm using `HttpOnly: true`. Where's my cookie?
+## Why is my cookie not being set?
 
-`HttpOnly` cookies are inaccessible to client-side JavaScript. But the restriction goes both ways: you cannot create a `HttpOnly` cookie either. The following is effectively a noop:
+There are a few reasons this could be happening:
+
+### You're using `HttpOnly: true`
+
+`HttpOnly` cookies are inaccessible to client-side JavaScript. But the restriction goes both ways: you cannot create an `HttpOnly` cookie either. The following is effectively a noop:
 
 ```javascript
 Cookies.set('foo', 'bar', { HttpOnly: true}) // no cookie is being set anywhere
 ```
+
+### You are using the `file://` protocol
+
+Chrome does not allow you to manipulate a cookie when opening a file directly in the browser. You have to use a server that serves the response through `http://` or `https://`.
