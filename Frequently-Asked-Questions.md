@@ -87,7 +87,7 @@ There are a few reasons this could be happening:
 `HttpOnly` cookies are inaccessible to client-side JavaScript. But the restriction goes both ways: you cannot create an `HttpOnly` cookie either. The following is effectively a noop:
 
 ```javascript
-Cookies.set('foo', 'bar', { HttpOnly: true}) // no cookie is being set anywhere
+Cookies.set('foo', 'bar', { HttpOnly: true }) // no cookie is being set anywhere
 ```
 
 ### You are using the `file://` protocol
