@@ -93,3 +93,7 @@ Cookies.set('foo', 'bar', { HttpOnly: true }) // no cookie is being set anywhere
 ### You are using the `file://` protocol
 
 Chrome does not allow you to manipulate a cookie when opening a file directly in the browser. You have to use a server that serves the response through `http://` or `https://`.
+
+## Why is my expiration time capped at 7 days, or 24 hours?
+
+As part of tracking prevention measures browsers may cap expiration at a certain time, especially for client-side written cookies. At the time of writing this is the case for Safari (7 days/24 hours) and Brave (7 days). https://www.cookiestatus.com/ provides an overview.
