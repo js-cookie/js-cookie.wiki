@@ -84,7 +84,7 @@ If you're using Chrome, check the feature "Continue where I left off". For more 
 
 Next check whether you‘ve restricted the cookie to a particular path while writing it. Also check that the value for a given path has been valid. Something like `*` isn’t and will not work the way you may think it does.
 
-Are cookies enabled at all in the browser and no extension is blocking it?
+Are cookies enabled at all in the browser and no extension is blocking them?
 
 ## Why is my cookie not being set?
 
