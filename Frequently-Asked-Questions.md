@@ -113,3 +113,7 @@ See https://www.cookiestatus.com for more information:
 ## Why is my expiration time capped at 7 days, or 24 hours?
 
 As part of tracking prevention measures browsers may cap expiration at a certain time, especially for client-side written cookies. At the time of writing this is the case for Safari (7 days/24 hours) and Brave (7 days). https://www.cookiestatus.com/ provides an overview.
+
+## Can you rewrite the library in TypeScript?
+
+No.
