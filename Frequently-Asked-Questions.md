@@ -78,11 +78,19 @@ No. js-cookie does not support two cookies with the same name in the same domain
 
 If you're using Chrome, check the feature "Continue where I left off". For more details, check [here](https://stackoverflow.com/a/10772420/1400037).
 
+## Why can‘t I get a particular cookie?
+
+`HttpOnly` cookies are inaccessible to client-side JavaScript, so check whether the cookie in question is such a cookie.
+
+Next check whether you‘ve restricted the cookie to a particular path while writing it. Also check that the value for a given path has been valid. Something like `*` isn’t and will not work the way you may think it does.
+
+Are cookies enabled at all in the browser and no extension is blocking it?
+
 ## Why is my cookie not being set?
 
 There are a few reasons this could be happening:
 
-### You're using `HttpOnly: true`
+### You're trying to use `HttpOnly: true`
 
 `HttpOnly` cookies are inaccessible to client-side JavaScript. But the restriction goes both ways: you cannot create an `HttpOnly` cookie either. The following is effectively a noop:
 
