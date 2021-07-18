@@ -116,4 +116,4 @@ As part of tracking prevention measures browsers may cap expiration at a certain
 
 ## Can you rewrite the library in TypeScript?
 
-No.
+[Work has begun.](https://github.com/carhartl/ts-cookie)
