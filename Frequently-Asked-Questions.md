@@ -86,6 +86,10 @@ Next check whether you‘ve restricted the cookie to a particular path while wri
 
 Are cookies enabled at all in the browser and no extension is blocking them?
 
+## Why won't you let me get a cookie with a particular attribute, say `path` or `expires`?
+
+It's not possible. Once the cookie has been written, its attributes can‘t be read out. The underlying API we‘re constraint to use doesn‘t support this: https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie
+
 ## Why is my cookie not being set?
 
 There are a few reasons this could be happening:
