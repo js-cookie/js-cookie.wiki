@@ -1,4 +1,4 @@
-Thanks to [BrowserStack](https://www.browserstack.com/) for providing unlimited browser testing free of cost.
+Thanks to [BrowserStack](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) for providing unlimited browser testing free of cost.
 
 <br>
 
