@@ -1,4 +1,4 @@
-Thanks to [BrowserStack](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) for providing unlimited browser testing free of cost.
+Thanks to [BrowserStack](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) for providing unlimited browser testing free of cost.
 
 <br>
 
