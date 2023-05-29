@@ -9,12 +9,12 @@ const port = 3000
 http
   .createServer((req, res) => {
     if (req.url.endsWith('/test')) {
-      res.setHeader('Set-Cookie', 'foo=nested; Path=/test; Max-Age=3600')
+      res.setHeader('Set-Cookie', 'foo=nested; Path=/test')
     } else {
-      res.setHeader('Set-Cookie', 'foo=top; Path=/; Max-Age=3600')
+      res.setHeader('Set-Cookie', 'foo=top; Path=/')
     }
     res.writeHead(200)
-    res.end('<p>Hello</p>')
+    res.end('<p><a href="/test">Go to /test</a></p>')
   })
   .listen(port, host, () => {
     console.log(`Server is running on http://${host}:${port}`)
