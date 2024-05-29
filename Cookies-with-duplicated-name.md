@@ -30,3 +30,4 @@ Cookie string:
 | Firefox 109.0.1       | `foo=nested; foo=top` |
 | Chrome 113.0.5672.126 | `foo=nested; foo=top` |
 | Safari 16.4           | `foo=nested; foo=top` |
+| Edge 125.0.2535.67    | `foo=nested; foo=top` |
