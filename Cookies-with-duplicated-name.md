@@ -25,9 +25,10 @@ In the browser visit `/`, and `/test`.
 
 Cookie string:
 
-| Browser               | `document.cookie`     |
-|-----------------------|-----------------------|
-| Firefox 109.0.1       | `foo=nested; foo=top` |
-| Chrome 113.0.5672.126 | `foo=nested; foo=top` |
-| Safari 16.4           | `foo=nested; foo=top` |
-| Edge 125.0.2535.67    | `foo=nested; foo=top` |
+| Browser                 | `document.cookie`     |
+|-------------------------|-----------------------|
+| Firefox 109.0.1         | `foo=nested; foo=top` |
+| Chrome 113.0.5672.126   | `foo=nested; foo=top` |
+| Safari 16.4             | `foo=nested; foo=top` |
+| Edge 125.0.2535.67      | `foo=nested; foo=top` |
+| Opera One 110.0.5130.49 | `foo=nested; foo=top` |
