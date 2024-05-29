@@ -14,7 +14,7 @@ http
       res.setHeader('Set-Cookie', 'foo=top; Path=/')
     }
     res.writeHead(200)
-    res.end('<p><a href="/test">Go to /test</a></p>')
+    res.end('<p><a href="/test">Go to /test</a></p><p id="cookie-p"></p><script>document.getElementById("cookie-p").innerText = document.cookie;</script>')
   })
   .listen(port, host, () => {
     console.log(`Server is running on http://${host}:${port}`)
