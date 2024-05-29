@@ -35,3 +35,4 @@ Cookie string:
 | Chrome for Android 125.0.6422.112 | `foo=nested; foo=top` |
 | Opera Mobile 82.3.4342.79590      | `foo=nested; foo=top` |
 | Opera Mini 81.0.2254.72209        | `foo=nested; foo=top` |
+| Firefox for Android 126.0.1       | `foo=nested; foo=top` |
