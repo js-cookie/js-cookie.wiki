@@ -120,13 +120,13 @@ const COOKIE_SET = [
     {
         name: "root-samesite-test",
         value: "root",
-        value: "toor",
+        nested_value: "toor",
         attrs: {SameSite: function(v) { return v === "root" ? "Strict" : "Lax"; }}
     },
     {
         name: "nested-samesite-test",
         value: "root",
-        value: "toor",
+        nested_value: "toor",
         attrs: {SameSite: function(v) { return v === "toor" ? "Strict" : "Lax"; }}
     }
 ]
@@ -195,5 +195,15 @@ The attributes array can have functions, as values, where the first parameter is
 
 NOTE: path-test is basically the old test.
 
-| Browser | Version | path-test | expire-test | big-root-test | big-nested-test | max-age-test | root-samesite-test | nested-samesite-test |
-|---------|---------|-----------|-------------|---------------|-----------------|--------------|--------------------|----------------------|
+| Browser | Version        | path-test                        | expire-test                          | max-age-test                           |
+|---------|----------------|----------------------------------|--------------------------------------|----------------------------------------|
+| Chrome  | 125.0.6422.113 | `path-test=toor; path-test=root` | `expire-test=toor; expire-test=root` | `max-age-test=toor; max-age-test=root` |
+
+| Browser | Version        | big-root-test                                                         | big-nested-test |
+|---------|----------------|-----------------------------------------------------------------------|-----------------|
+| Chrome  | 125.0.6422.113 | `big-root-test=nested; big-root-test=SomeValueBiggerThanTheNestedOne` | `big-nested-test=SomeValueBiggerThanTheRootOne; big-nested-test=root` |
+
+
+| Browser | Version        | root-samesite-test                                 | nested-samesite-test                                   |
+|---------|----------------|----------------------------------------------------|--------------------------------------------------------|
+| Chrome  | 125.0.6422.113 | `root-samesite-test=toor; root-samesite-test=root` | `nested-samesite-test=toor; nested-samesite-test=root` |
