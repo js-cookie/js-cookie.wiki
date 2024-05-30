@@ -198,12 +198,15 @@ NOTE: path-test is basically the old test.
 | Browser | Version        | path-test                        | expire-test                          | max-age-test                           |
 |---------|----------------|----------------------------------|--------------------------------------|----------------------------------------|
 | Chrome  | 125.0.6422.113 | `path-test=toor; path-test=root` | `expire-test=toor; expire-test=root` | `max-age-test=toor; max-age-test=root` |
+| Firefox | 125.0.3        | `path-test=toor; path-test=root` | `expire-test=toor; expire-test=root` | `max-age-test=toor; max-age-test=root` |
 
 | Browser | Version        | big-root-test                                                         | big-nested-test |
 |---------|----------------|-----------------------------------------------------------------------|-----------------|
 | Chrome  | 125.0.6422.113 | `big-root-test=nested; big-root-test=SomeValueBiggerThanTheNestedOne` | `big-nested-test=SomeValueBiggerThanTheRootOne; big-nested-test=root` |
+| Firefox | 125.0.3        | `big-root-test=nested; big-root-test=SomeValueBiggerThanTheNestedOne` | `big-nested-test=SomeValueBiggerThanTheRootOne; big-nested-test=root` |
 
 
 | Browser | Version        | root-samesite-test                                 | nested-samesite-test                                   |
 |---------|----------------|----------------------------------------------------|--------------------------------------------------------|
 | Chrome  | 125.0.6422.113 | `root-samesite-test=toor; root-samesite-test=root` | `nested-samesite-test=toor; nested-samesite-test=root` |
+| Firefox | 125.0.3        | `root-samesite-test=toor; root-samesite-test=root` | `nested-samesite-test=toor; nested-samesite-test=root` |
